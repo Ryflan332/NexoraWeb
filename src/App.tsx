@@ -684,7 +684,7 @@ export default function App() {
               <ul className="mt-3.5 space-y-2.5 text-xs text-[#3A4650] sm:text-sm">
                 <li className="flex items-start gap-2.5">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#142634]" />
-                  <span>Jakarta Pusat, DKI Jakarta</span>
+                  <span>Jakarta, DKI Jakarta</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Mail className="h-4 w-4 shrink-0 text-[#142634]" />
@@ -692,7 +692,7 @@ export default function App() {
                     href="mailto:halo@nexoraweb.id"
                     className="transition-colors hover:text-[#142634] hover:underline"
                   >
-                    halo@nexoraweb.id
+                    nexoraweb213@gmail.com
                   </a>
                 </li>
                 <li className="flex items-center gap-2.5">
@@ -703,12 +703,12 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="transition-colors hover:text-[#142634] hover:underline"
                   >
-                    +62 812-3456-7890
+                    +62 851-8310-3489
                   </a>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Clock className="h-4 w-4 shrink-0 text-[#142634]" />
-                  <span>Senin – Sabtu, 09.00 – 17.30 WIB</span>
+                  <span>Senin – Minggu , 09.00 – 21.00 WIB</span>
                 </li>
               </ul>
             </div>

@@ -451,7 +451,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'lama-proses',
     question: 'Berapa lama proses pembuatan website di Nexora Web?',
     answer:
-      'Untuk paket Starter (Landing Page) estimasi pengerjaan 5–7 hari kerja. Paket Business (Company Profile) selesai dalam 10–14 hari kerja setelah seluruh materi kami terima. Untuk sistem web custom atau E-Commerce menyesuaikan kompleksitas fitur.',
+      'Untuk paket Starter (Landing Page) estimasi pengerjaan 3–5 hari kerja. Paket Business (Company Profile) selesai dalam 7–14 hari kerja setelah seluruh materi kami terima. Untuk sistem web custom atau E-Commerce menyesuaikan kompleksitas fitur.',
   },
   {
     id: 'materi-konten',
@@ -469,6 +469,6 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'dukungan-teknis',
     question: 'Apakah tersedia dukungan jika ada kendala setelah website rilis?',
     answer:
-      'Ya, setiap paket sudah termasuk garansi teknis dan pendampingan pasca-peluncuran (3 bulan untuk Business dan 6 bulan untuk Custom). Tim kami siap membantu pembaruan ringan, pengecekan keamanan, maupun konsultasi pengembangan fitur baru.',
+      'Ya, setiap paket sudah termasuk garansi teknis dan pendampingan pasca-peluncuran (1 bulan untuk Starter, 3 bulan untuk Business, dan 6 bulan untuk Custom). Tim kami siap membantu pembaruan ringan, pengecekan keamanan, maupun konsultasi pengembangan fitur baru.',
   },
 ];
