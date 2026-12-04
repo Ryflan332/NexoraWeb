@@ -9,10 +9,11 @@ interface PortfolioPreviewProps {
 export function PortfolioPreview({ project, compact = false }: PortfolioPreviewProps) {
   void compact;
 
-  if (
+if (
   project.id === 'rolling-door-jabodetabek' ||
   project.id === 'sistem-informasi-seni-budaya' ||
-  project.id === 'gado-gado-prapatan'
+  project.id === 'gado-gado-prapatan' ||
+  project.id === 'mytask-sisfor'
 ) {
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#EAE4D9]">
