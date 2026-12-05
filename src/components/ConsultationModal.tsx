@@ -10,9 +10,9 @@ interface ConsultationModalProps {
 
 const PACKAGE_OPTIONS = [
   'Konsultasi Umum / Belum Yakin',
-  'Paket Starter (Rp 1.500.000)',
-  'Paket Business (Rp 3.500.000)',
-  'Paket Custom / E-Commerce (Mulai Rp 6.500.000)',
+  'Paket Starter (Rp 650.000)',
+  'Paket Business (Rp 1.650.000)',
+  'Paket Custom / E-Commerce (Mulai Rp 3.200.000)',
 ];
 
 export function ConsultationModal({
