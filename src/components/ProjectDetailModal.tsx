@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import {
   AlertTriangle,
   CheckCircle2,
+  ExternalLink,
   Lightbulb,
   MessageCircle,
   X,
@@ -75,15 +76,26 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 {project.fullSummary}
               </p>
             </div>
-            <a
-              href={waOrderUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#142634] px-4 py-2.5 text-sm font-semibold text-[#FBF9F5] transition-colors hover:bg-[#1E364A]"
-            >
-              <MessageCircle className="h-4 w-4" />
-              Pesan Website Serupa
-            </a>
+            <div className="flex shrink-0 flex-wrap items-center gap-2.5">
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#E5DFD5] bg-[#FBF9F5] px-4 py-2.5 text-sm font-semibold text-[#142634] transition-colors hover:bg-[#EDE8DE]"
+              >
+                <ExternalLink className="h-4 w-4" />
+                Live Preview
+              </a>
+              <a
+                href={waOrderUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#142634] px-4 py-2.5 text-sm font-semibold text-[#FBF9F5] transition-colors hover:bg-[#1E364A]"
+              >
+                <MessageCircle className="h-4 w-4" />
+                Pesan Website Serupa
+              </a>
+            </div>
           </div>
 
           {/* Meta Bar */}

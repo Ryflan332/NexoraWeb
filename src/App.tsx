@@ -317,18 +317,19 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => setSelectedProject(project)}
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[#E5DFD5] bg-white px-4 py-2.5 text-xs font-semibold text-[#142634] transition-colors hover:bg-[#142634] hover:text-[#FBF9F5] sm:w-auto cursor-pointer"
+                      className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg border border-[#E5DFD5] bg-white px-4 py-2.5 text-xs font-semibold text-[#142634] transition-colors hover:bg-[#142634] hover:text-[#FBF9F5] sm:flex-initial cursor-pointer"
                     >
                       <span>Detail Proyek</span>
-                      <ExternalLink className="h-3.5 w-3.5" />
                     </button>
-                    <button
-                      type="button"
-                      onClick={() => setSelectedProject(project)}
-                      className="hidden items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold text-[#3A4650] transition-colors hover:bg-[#F3EDE3] hover:text-[#142634] sm:inline-flex cursor-pointer"
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#142634] px-4 py-2.5 text-xs font-semibold text-[#FBF9F5] transition-colors hover:bg-[#1E364A] sm:flex-initial sm:bg-transparent sm:px-3 sm:py-2 sm:text-[#3A4650] sm:hover:bg-[#F3EDE3] sm:hover:text-[#142634]"
                     >
                       <span>Live Preview</span>
-                    </button>
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
                   </div>
                 </div>
               </article>
